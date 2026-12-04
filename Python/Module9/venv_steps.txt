@@ -1,0 +1,20 @@
+How to create and use a Python virtual environment
+==================================================
+
+1. Create it (inside the project folder):
+       python3 -m venv .venv
+   This makes a .venv/ folder with its own Python and pip.
+
+2. Activate it:
+       source .venv/bin/activate
+   The prompt now shows (.venv); "python" and "pip" use the venv.
+
+3. Install packages (they stay inside .venv, not system-wide):
+       pip install <package>
+   For this project:
+       pip install mypy flake8 pydantic
+
+5. Deactivate when done:
+       deactivate
+
+Note: do not commit .venv/ to git; it is listed in .gitignore.
