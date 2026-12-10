@@ -42,9 +42,9 @@ if __name__ == "__main__":
     spells = ["darkness", "tornado", "freeze", "meteor"]
     print("Testing artifact sorter...")
     sorted_artifacts = artifact_sorter(artifacts)
-    print(f"{sorted_artifacts[0]["name"]} ({sorted_artifacts[0]["power"]} "
+    print(f"{sorted_artifacts[0]['name']} ({sorted_artifacts[0]['power']} "
           "power) comes before "
-          f"{sorted_artifacts[1]["name"]} ({sorted_artifacts[1]["power"]} "
+          f"{sorted_artifacts[1]['name']} ({sorted_artifacts[1]['power']} "
           "power)")
     print()
     print("Testing spell transformer...")
